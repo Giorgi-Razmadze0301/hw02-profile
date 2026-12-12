@@ -10,4 +10,4 @@ sessionsDone = sessionsDone + 1;
 console.log(`Hi, I am ${firstName} ${lastName}, from ${city}. I am ${age} years old. Is student ${isStudent}, first homework done ${firstHomeworkDone}, sessions done ${sessionsDone}.`);
 console.log(typeof city);
 console.log(typeof age);
-console.log(typeof isStudent)
+console.log(typeof isStudent);
